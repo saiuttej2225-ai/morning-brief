@@ -341,5 +341,12 @@
   "sent": 6,
   "failed": 0,
   "items": 59
+ },
+ {
+  "date": "2027-01-01",
+  "subscribers": 6,
+  "sent": 6,
+  "failed": 0,
+  "items": 60
  }
 ]
